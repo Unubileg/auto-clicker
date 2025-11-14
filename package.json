@@ -1,0 +1,27 @@
+{
+    "name": "odoo-auto-attendance",
+    "version": "1.0.0",
+    "description": "Automated check-in and check-out system for Odoo attendance tracking",
+    "main": "auto-checkin.js",
+    "scripts": {
+        "checkin": "node auto-checkin.js",
+        "checkout": "node auto-checkout.js",
+        "setup": "node setup.js",
+        "install-scheduler": "node setup.js --install-scheduler"
+    },
+    "keywords": [
+        "odoo",
+        "attendance",
+        "automation",
+        "playwright"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "playwright": "^1.40.0",
+        "dotenv": "^16.3.1"
+    },
+    "engines": {
+        "node": ">=14.0.0"
+    }
+}
